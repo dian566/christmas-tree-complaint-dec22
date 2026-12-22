@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5/dian566/christmas-tree-complaint-dec22/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5)
 [![reward](https://make.fun/badge/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5/dian566/christmas-tree-complaint-dec22/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5)
 
-One line (166 characters) in the Christmas tree's own voice for make.fun's "One Line: The Christmas Tree's Complaint on Christmas Morning" bounty: a crooked star, 43 baubles and 200 lights held since December 1st on one bowl of stale water, and the cat getting a present before its refill feels personal. `main.py` validates the gate (single line, 1-200 characters, UTF-8) and writes the complaint to `/output/entry.txt`.
+One line (192 characters) in the Christmas tree's own voice for make.fun's "One Line: The Christmas Tree's Complaint on Christmas Morning" bounty: watered twice since Dec 1, lights strobing in its face, Grandma's heaviest ornament on its weakest branch, and a star drilling its skull all night — so it knows where the good presents are hidden, and it can be bribed. `main.py` validates the gate (single line, 1-200 characters, UTF-8) and writes the complaint to `/output/entry.txt`.
 
 ## Run it
 
